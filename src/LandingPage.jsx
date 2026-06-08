@@ -163,11 +163,11 @@ export default function LandingPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="#booking" className="bg-brand-cta hover:bg-brand-ctahover text-white px-8 py-4 rounded-xl font-bold text-base lg:text-lg transition-all shadow-md text-center flex items-center justify-center gap-2">
+                <a href="#booking" className="bg-brand-cta hover:bg-brand-ctahover text-white px-8 py-4 rounded-xl font-bold text-base lg:text-lg transition-all shadow-md hover:shadow-brand-cta/30 hover:shadow-lg text-center flex items-center justify-center gap-2 transform hover:-translate-y-1">
                   BOOK MY FREE DEMO CLASS
                   <ArrowRight className="w-5 h-5" />
                 </a>
-                <a href="#careers" className="bg-white hover:bg-gray-50 text-brand-text border border-brand-border px-8 py-4 rounded-xl font-bold text-base lg:text-lg transition-all text-center flex items-center justify-center">
+                <a href="#careers" className="bg-white hover:bg-brand-secondary text-brand-text border-2 border-brand-border hover:border-brand-primary/20 px-8 py-4 rounded-xl font-bold text-base lg:text-lg transition-all text-center flex items-center justify-center transform hover:-translate-y-1">
                   EXPLORE CAREER OPPORTUNITIES
                 </a>
               </div>
@@ -408,42 +408,42 @@ export default function LandingPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><Award className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Industry Expert Faculty</h3>
               <p className="text-sm text-gray-600">Learn directly from seasoned professionals currently succeeding in the fitness industry.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><Dumbbell className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Practical Learning</h3>
               <p className="text-sm text-gray-600">Move beyond textbooks with hands-on application and real-world scenarios.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><FileBadge className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Professional Certification</h3>
               <p className="text-sm text-gray-600">Earn credentials that are recognized and respected by employers nationwide.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><BookOpen className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Career-Oriented Curriculum</h3>
               <p className="text-sm text-gray-600">Syllabus designed specifically to meet current market demands and job requirements.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><MonitorSmartphone className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Online & Offline Learning</h3>
               <p className="text-sm text-gray-600">Flexible learning modes to suit your schedule and geographical location.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><Briefcase className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Placement Support</h3>
               <p className="text-sm text-gray-600">Dedicated assistance to help you secure interviews and land your dream job.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><Users className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Mentorship</h3>
               <p className="text-sm text-gray-600">Ongoing guidance to navigate your career path even after course completion.</p>
             </div>
-            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-md transition-shadow bg-brand-bg">
+            <div className="p-6 rounded-2xl border border-brand-border hover:shadow-lg hover:border-brand-primary/20 hover:-translate-y-1 transition-all duration-300 bg-brand-bg group">
               <div className="w-12 h-12 bg-brand-alternate text-brand-primary rounded-xl flex items-center justify-center mb-4"><Network className="w-6 h-6" /></div>
               <h3 className="text-lg font-bold text-brand-text mb-2">Student Community</h3>
               <p className="text-sm text-gray-600">Join a growing network of alumni and fellow aspiring fitness professionals.</p>
@@ -468,9 +468,9 @@ export default function LandingPage() {
               { icon: Rocket, title: "Fitness Entrepreneur" },
               { icon: Building, title: "Gym Owner" },
             ].map((career, index) => (
-              <div key={index} className="bg-white p-6 rounded-2xl text-center border border-brand-border/50 shadow-sm hover:-translate-y-1 transition-transform">
-                <div className="w-16 h-16 mx-auto bg-brand-secondary rounded-full flex items-center justify-center mb-4">
-                  <career.icon className="w-8 h-8 text-brand-primary" />
+              <div key={index} className="bg-white p-6 rounded-2xl text-center border border-brand-border/50 shadow-sm hover:shadow-md hover:-translate-y-2 hover:border-brand-primary/30 transition-all duration-300 group">
+                <div className="w-16 h-16 mx-auto bg-brand-secondary group-hover:bg-brand-alternate rounded-full flex items-center justify-center mb-4 transition-colors">
+                  <career.icon className="w-8 h-8 text-brand-primary group-hover:scale-110 transition-transform" />
                 </div>
                 <h4 className="font-bold text-brand-text text-sm md:text-base">{career.title}</h4>
               </div>
